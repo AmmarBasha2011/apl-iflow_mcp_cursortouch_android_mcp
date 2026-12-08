@@ -1,0 +1,20 @@
+{
+  "name": "iflow_mcp_cursortouch_android_mcp",
+  "package": "iflow-mcp_cursortouch-android-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة iflow_mcp_cursortouch_android_mcp — مكتبة android_mcp للغة APL للغة APL",
+  "description": "مكتبة android_mcp للغة APL. كلمات عربية للغة APL تلف حزمة android_mcp.",
+  "entry": "iflow_mcp_cursortouch_android_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iflow-mcp_cursortouch-android-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iflow_mcp_cursortouch_android_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iflow_mcp_cursortouch_android_mcp"
+}
